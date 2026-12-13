@@ -43,7 +43,6 @@ AI/ML engineer. I build systems that know who is typing, and I work on fraud, id
 ## Certifications
 
 - LLM evaluation, Arize AI
-- Claude API, Anthropic
 - Generative AI and Python for Data Science, IBM
 - Statistics and DBMS, Infosys Springboard
 - AI Essentials, EXIN BCS
